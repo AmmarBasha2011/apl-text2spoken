@@ -1,0 +1,20 @@
+{
+  "name": "text2spoken",
+  "package": "text2spoken",
+  "version": "1.0.0",
+  "title": "مكتبة text2spoken للغة APL",
+  "description": "مكتبة text2spoken للغة APL. كلمات عربية للغة APL تلف حزمة text2spoken.",
+  "entry": "text2spoken_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "text2spoken"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "text2spoken"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-text2spoken"
+}
